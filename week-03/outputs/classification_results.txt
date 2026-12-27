@@ -1,0 +1,10 @@
+WINE CLASSIFICATION\nDataset: built-in sklearn Wine (178 rows, 13 features)\nFeatures: 13 numeric chemical measurements; target: wine class (0, 1, 2)\nDevelopment rows: 142; held-out test rows: 36\n\nValidation accuracy:\n  Logistic Regression: 1.0000\n  KNN (k=5): 0.9722\n  SVM (RBF): 0.9722\nSelected model: Logistic Regression\nHeld-out test accuracy: 0.9722\nHeld-out classification report:\n              precision    recall  f1-score   support
+
+     class_0       1.00      1.00      1.00        12
+     class_1       0.93      1.00      0.97        14
+     class_2       1.00      0.90      0.95        10
+
+    accuracy                           0.97        36
+   macro avg       0.98      0.97      0.97        36
+weighted avg       0.97      0.97      0.97        36
+\nFirst five held-out predictions (actual -> predicted):\n  class_0 -> class_0\n  class_2 -> class_1\n  class_0 -> class_0\n  class_1 -> class_1\n  class_1 -> class_1\n\nBoundary test (empty input): correctly rejected - Input must contain at least one example.
